@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ischool</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.3s ease;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #2c3e50;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+
+        nav {
+            text-align: center;
+            background-color: #2980b9;
+            padding: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 10px;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #e74c3c;
+        }
+
+        section {
+            text-align: center;
+            padding: 40px 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        .document-link {
+            display: block;
+            margin-bottom: 15px;
+            color: #e74c3c;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .document-link:hover {
+            color: #c0392b;
+        }
+
+        .download-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e74c3c;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .download-button:hover {
+            background-color: #c0392b;
+        }
+
+        .category {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .category:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Υλικό - ischool</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Αρχική</a>
+        <a href="about.html">Ποιοι είμαστε</a>
+        <a href="contact.html">Επικοινωνία</a>
+        <a href="materials.html">Υλικό</a>
+    </nav>
+
+    <section>
+        <h2>Κατηγορίες</h2>
+
+        <div class="category">
+            <h3>Γ' Γυμνασίου</h3>
+            <a class="document-link" href="C:\Users\user\Desktop\Work\Project ischool\Word files\ΑΡΧΕΙΟ.docx" download>
+                <button class="download-button">ΕΞΕΤΑΣΕΙΣ ΠΛΗΡΟΦΟΡΙΚΗΣ</button>
+            </a>
+            <a class="document-link" href="C:\Users\user\Desktop\Work\Project ischool\Word files\Δ.Χ.docx" download>
+                <button class="download-button">ΔΙΑΓΩΝΙΣΜΑ ΧΗΜΕΙΑΣ ΕΝ.1-2</button>
+            </a>
+            <a class="document-link" href="C:\Users\user\Desktop\Work\Project ischool\Word files\Δ.Φ.docx" download>
+                <button class="download-button">ΔΙΑΓΩΝΙΣΜΑ ΦΥΣΙΚΗΣ ΚΕΦ.2</button>
+            </a>
+        </div>
+
+        <div class="category">
+            <h3>Β' Γυμνασίου</h3>
+            <a class="document-link" href="C:\Users\user\Desktop\Work\Project ischool\Word files\Μ.Φ.docx" download>
+                <button class="download-button">ΜΑΘΗΜΑΤΙΚΑ ΓΕΩΜΕΤΡΙΑ</button>
+            </a>
+        </div>
+    </section>
+</body>
+
+</html>
+

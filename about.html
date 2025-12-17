@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ischool</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.3s ease;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #2c3e50;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+
+        nav {
+            text-align: center;
+            background-color: #2980b9;
+            padding: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 10px;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #e74c3c;
+        }
+
+        section {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #ecf0f1;
+            color: #333;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        body.loaded section {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .document-link {
+            display: block;
+            margin-bottom: 15px;
+            color: #e74c3c;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .document-link:hover {
+            color: #c0392b;
+        }
+
+        .download-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e74c3c;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .download-button:hover {
+            background-color: #c0392b;
+        }
+
+        .category {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .category:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Ποιοι Είμαστε - ischool</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Αρχική</a>
+        <a href="about.html">Ποιοι είμαστε</a>
+        <a href="contact.html">Επικοινωνία</a>
+        <a href="material.html">Υλικό</a>
+    </nav>
+
+    <section>
+        <img src="https://gnomonas.edu.gr/wp-content/uploads/2023/07/j0409045-768x614.jpg" alt="School Image">
+        <div>
+            <h2>Η φιλοσοφία μας</h2>
+            <p>Στο <strong>ischool</strong>, πιστεύουμε ότι η εκπαίδευση πρέπει να είναι προσβάσιμη για όλους. Με αγάπη και αφοσίωση, παρέχουμε δωρεάν υλικό δευτεροβάθμιας εκπαίδευσης, είτε είστε μαθητής που εξερευνά νέες γνώσεις, είτε καθηγητής που αναζητά τρόπους για να εμπνεύσει και να ενθαρρύνει τους μαθητές.</p>
+    
+            <p>Με στόχο τη δημιουργία ενός κοινού χώρου μάθησης, προσφέρουμε πλούσιο περιεχόμενο, εκπαιδευτικά υλικά και εργαλεία για την ενίσχυση της μάθησης και την ανάπτυξη των δεξιοτήτων σας. Στο <strong>ischool</strong>, αφιερωνόμαστε στην αριστεία της εκπαίδευσης. Με δέσμευση προς την ποιότητα, παρέχουμε ποικίλο υλικό που καλύπτει εκτενώς τα μαθήματα της δευτεροβάθμιας εκπαίδευσης.</p>
+    
+            <p>Αναζητούμε συνεχώς νέες μεθόδους για να εμπνεύσουμε τους μαθητές και να ενισχύσουμε την μάθησή τους. Η συλλογή μας περιλαμβάνει εκπαιδευτικά υλικά που εξυπηρετούν διάφορα επίπεδα και ενδιαφέροντα. Από σημειώσεις που καλύπτουν τις βασικές έννοιες μέχρι διαγωνίσματα που ενδυναμώνουν τις δεξιότητες κρίσης, παρέχουμε πόρους που στοχεύουν στην πλήρη εκπαιδευτική εμπειρία.</p>
+    
+            <p>Με υπερηφάνεια υποστηρίζουμε τους εκπαιδευτικούς και τους μαθητές σε αυτό το ταξίδι της γνώσης, παρέχοντας πόρους που εμπνέουν την περιέργεια και προάγουν την επιτυχία. Στο <strong>ischool</strong>, η εκπαίδευση είναι περισσότερο απλά κείμενα και αριθμοί – είναι η ευκαιρία για ανάπτυξη και εξέλιξη.</p>
+        </div>
+    </section>
+    
+
+    <script>
+        document.body.classList.add('loaded');
+    </script>
+</body>
+
+</html>
